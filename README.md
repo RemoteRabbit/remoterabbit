@@ -90,7 +90,7 @@
 <div align="center">
 
 <!--START_SECTION:badges-->
-[![GitHub Foundations](https://images.credly.com/size/80x80/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png)](https://www.credly.com/badges/6826b76e-84e5-4811-ba05-0b81951b0a4d)
+[![GitHub Foundations](https://images.credly.com/size/80x80/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png)](https://www.credly.com/badges/1d5113e1-3799-4609-bb5e-250f958c738d)
 [![Microsoft Certified: Azure Data Fundamentals](https://images.credly.com/size/80x80/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png)](https://www.credly.com/badges/d7e7486f-b75d-4ed0-8eee-eefad911be32)
 [![Microsoft Certified: Azure Fundamentals](https://images.credly.com/size/80x80/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png)](https://www.credly.com/badges/e9ea8291-0756-4a4c-9079-ea93efd8f670)
 [![Cloud Digital Leader Certification](https://images.credly.com/size/80x80/images/44994cda-b5b0-44cb-9a6d-d29b57163073/image.png)](https://www.credly.com/badges/55d1c6c0-4c6a-475a-9e2e-c2e71a79e7a6)
