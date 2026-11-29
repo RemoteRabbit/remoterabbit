@@ -107,10 +107,10 @@
 ## 🔥 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#23](https://github.com/RemoteRabbit/open-docs/issues/23#issuecomment-7046126202) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
-2. 🔒 Closed issue [#23](https://github.com/RemoteRabbit/open-docs/issues/23) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
-3. 🗣 Commented on [#23](https://github.com/RemoteRabbit/open-docs/issues/23#issuecomment-7022117942) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
-4. 🎉 Merged PR [#32](https://github.com/RemoteRabbit/open-docs/pull/32) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+1. ℹ️ Assigned PR [#38](https://github.com/RemoteRabbit/open-docs/pull/38) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+2. 🎉 Merged PR [#47](https://github.com/RemoteRabbit/open-docs/pull/47) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+3. 💪 Opened PR [#47](https://github.com/RemoteRabbit/open-docs/pull/47) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+4. 🎉 Merged PR [#46](https://github.com/RemoteRabbit/open-docs/pull/46) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
 <!--END_SECTION:activity-->
 
 <div align="center">
