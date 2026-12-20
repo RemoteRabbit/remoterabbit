@@ -107,10 +107,10 @@
 ## 🔥 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#38](https://github.com/RemoteRabbit/open-docs/pull/38) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
-2. 🎉 Merged PR [#47](https://github.com/RemoteRabbit/open-docs/pull/47) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
-3. 💪 Opened PR [#47](https://github.com/RemoteRabbit/open-docs/pull/47) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
-4. 🎉 Merged PR [#46](https://github.com/RemoteRabbit/open-docs/pull/46) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+1. 🎉 Merged PR [#52](https://github.com/RemoteRabbit/open-docs/pull/52) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+2. 💪 Opened PR [#52](https://github.com/RemoteRabbit/open-docs/pull/52) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+3. 🎉 Merged PR [#50](https://github.com/RemoteRabbit/open-docs/pull/50) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
+4. 💪 Opened PR [#50](https://github.com/RemoteRabbit/open-docs/pull/50) in [RemoteRabbit/open-docs](https://github.com/RemoteRabbit/open-docs)
 <!--END_SECTION:activity-->
 
 <div align="center">
